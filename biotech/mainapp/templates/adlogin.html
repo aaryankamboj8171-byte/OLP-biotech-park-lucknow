@@ -1,0 +1,31 @@
+{%extends 'parent.html'%}
+{% block body%}
+<!-- admin login form start -->
+<div class="row mt-2" style=" background-image: linear-gradient(to right,rgb(4, 89, 209),rgb(18,121,5))">
+    <div class="col-md-8 mx-auto p-5">
+    <form action="" method="post" class="w-75 mx-auto p-5 rounded-4 shadow-lg bg-dark text-light">
+        {%csrf_token%}
+        <h5>Admin login</h5>
+        <br>
+        <label for="">Enter Email</label>
+        <input type="email"  name="email" class="form-control rounded-pill">
+        <br>
+        <label for="">Enter password</label>
+        <input type="password" name="password" class="form-control rounded-pill">
+        <br>
+        <input type="submit" value="Login" class="btn btn-primary form-control">
+
+
+
+
+
+
+    </form>
+</div>
+</div>
+
+ <!-- admin login form end -->
+
+
+
+{%endblock%}
